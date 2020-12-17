@@ -63,7 +63,24 @@ We spoke to Kevin to clarify the specifications required for the GeoNetwork [cat
 
 We spoke the the service desk regarding our ticket #8. The lack of documentation for the NZODN service provided by an third-party vendor is not ideal. We are making direct changes to a production server. The only backup available is to restart the entire server (which can take a couple of days). However, for now we will be granted sudo access to use the `robot` user on the `wellimos` server.
 
+## 2020-11-12
 
+- Learn how GeoServer is set up on the Wellmos server. It is an open-source application written in Java.
+- Write documentation for how the NZODN, GeoSever, GeoNetwork, has been set up.
+- Make a diagram to explain the NZODN workflow 
+- Fix bounding for GeoServer + GeoNetwork. No longer goes across the entire map.
+- Transformed the West bounding box to show as one box on the same screen 
+- Updating the versions of the open-source software that NZODN uses.
+
+## 2020-12-17
+
+- The rasters did no have projections set, so the zipfile needs to be updated
+- same folder as previous, needs to be moved to the publish directory when updated
+- raise a ticket for the security explot on the GeoServer page
+- add a geometry polygon representing the bounding box to the `bio.biological_map` table 
+- use MakeEnvelop to insert a rectangular polygon
+- min(long), min(lat), max(long), max(lat)
+- need to make a business to invoice NIWA for work
 
 
 
