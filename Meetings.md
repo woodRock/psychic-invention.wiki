@@ -44,6 +44,7 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 - plan to set up the database, copy a schema, use this as a testbed.
 - enter the metadata the following week.
 
+
 ## 2020-10-08
 
 The NZODN ingestion project is off to a good start. Andrea and Susi joined me on teams to discuss the details of the job. The project consists of ingesting two datasets to a GeoServer application. Biology and CTD dataset. These have been discussed previously (at the workshop #1).
@@ -51,13 +52,3 @@ The NZODN ingestion project is off to a good start. Andrea and Susi joined me on
 We now have a port of contact for the technical and scientific aspects of each dataset. For the Biology dataset, we have Dave Bowden (Scientist) and Glenn Wallbran (Technician). For the CTD we have Brett Grant (Scientist), and again Glenn. Additionally, should I have peripheral questions I can contact Susi (Geo-Physicist). Her availability is limited due to a voyage on the Tangora.
 
 Andrea has suggested that I come into Niwa twice a week in order to make progress towards this project. Andrea is a Python developer and mentor to me, who will be able to provide guidance towards the best path forward. Ideally, I should meet the deadline of one ingested dataset by Christmas. Today I set up this Github repository to track my progress towards this goal.
-
-## 2020-08-22
-
-Yesterday at my internship I had a meeting with Susi and Andrea. this was regarding the NZODN Data Ingestion. This involves ingesting a dataset to the GeoServer by Christmas. I will ingest one dataset as work experience. then once successful, I will be contracted to ingest each dataset afterwards.
-
-The difficulty in ingesting data arises from multi-disciplinary data sets. For example, Seismic, Ecological, Weather. They each come with their own preferences for file formats and conventions. The project exists since Niwa must make a certain quota of their data available to the public.
-
-Glenn, who works at Catalyst, was previously in charge of ingesting GIS data from Niwa into the NZODN. This work has an existing codebase written in Python for ingesting existing datasets.
-
-(Optional) There is also a possibility of integrating an existing wellmapsrvdev02 Postgres server. This could be used to store the data on. GeoServer is a portal for storing files, and not an RDBMS.
