@@ -17,7 +17,7 @@ We now have a port of contact for the technical and scientific aspects of each d
 Andrea has suggested that I come into Niwa twice a week in order to make progress towards this project. Andrea is a Python developer and mentor to me, who will be able to provide guidance towards the best path forward. Ideally, I should meet the deadline of one ingested dataset by Christmas. Today I set up this Github repository to track my progress towards this goal.
 
 
-## 2020-08-26
+## 2020-10-26
 
 Andrea, Susi and I had a meeting do discuss the progress towards the NZODN project. In this meeting, we discussed the requirements for the project and addressed the questions raised in #4.
 
