@@ -17,15 +17,15 @@ We now have a port of contact for the technical and scientific aspects of each d
 Andrea has suggested that I come into Niwa twice a week in order to make progress towards this project. Andrea is a Python developer and mentor to me, who will be able to provide guidance towards the best path forward. Ideally, I should meet the deadline of one ingested dataset by Christmas. Today I set up this Github repository to track my progress towards this goal.
 
 
-## 26/06/20
+## 2020-08-26
 
-Andrea, Susi and I had a meeting do discuss the progress towards the NZODN project. In this meeting we discussed the requirements for the project, and addressed the questions raised in #4.
+Andrea, Susi and I had a meeting do discuss the progress towards the NZODN project. In this meeting, we discussed the requirements for the project and addressed the questions raised in #4.
 
 ### Data Analysis
 - _CR\_finalforweb.csv_: points for all the datasets.
 - _CR\_Classification_: normal geo tiffs.
 - _final_single_taxon_ensembles_: two folders with 20 rasters.
-- _CV_: confidence layer, probability of the observation being accurate.
+- _CV_: confidence layer, the probability of the observation is accurate.
 - _HS_: habitat suitability, the likelihood a taxon lives where it was observed.
 
 ### Requirements
@@ -57,11 +57,11 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 
 ### Kevin Mackay
 
-We spoke to Kevin to clarify the specifications required for the GeoNetwork [catalogue](https://nzodn.nz/geonetwork/). All that is required is the URL for WMS and WFS. Kevin described the downloading as a blackbox, likely to be handled by the [GeoServer](https://nzodn.nz/geoserver/web/). We now have an account on the metadata catalogue, this can be used to create entries. These entries are not visible to the public, until we change the permissions. 
+We spoke to Kevin to clarify the specifications required for the GeoNetwork [catalogue](https://nzodn.nz/geonetwork/). All that is required is the URL for WMS and WFS. Kevin described the downloading as a blackbox, likely to be handled by the [GeoServer](https://nzodn.nz/geoserver/web/). We now have an account on the metadata catalogue, this can be used to create entries. These entries are not visible to the public until we change the permissions. 
 
 ### Service Desk
 
-We spoke the the service desk regarding our ticket #8. The lack of documentation for the NZODN service provided by an third-party vendor is not ideal. We are making direct changes to a production server. The only backup available is to restart the entire server (which can take a couple of days). However, for now we will be granted sudo access to use the `robot` user on the `wellimos` server.
+We spoke the service desk regarding our ticket #8. The lack of documentation for the NZODN service provided by a third-party vendor is not ideal. We are making direct changes to a production server. The only backup available is to restart the entire server (which can take a couple of days). However, for now, we will be granted sudo access to use the `robot` user on the `wellimos` server.
 
 ## 2020-11-12
 
@@ -100,5 +100,5 @@ We spoke the the service desk regarding our ticket #8. The lack of documentation
 - credentials for the database for testing purposes
 - update `pg_hba.conf` so we can connect from central to NZODN and vice versa
 - CRON job is on the wellimos server, the data is _pulled_ not _pushed_.
-- aim for end of April - **BEFORE** the end of the financial year
+- aim for the end of April - **BEFORE** the end of the financial year
 - email Glenn, how to add Filters (i.e., Temporal Extent, Depth) on NZODN
