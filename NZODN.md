@@ -21,9 +21,3 @@ The zip folder contains the public-facing data that can be downloaded. We store 
 ### NZODN
 
 [NZODN](https://nzodn.nz/), is a fork of the open-source [https://github.com/aodn](https://github.com/aodn). This utilizes open-source tools with best practise OGC standards to create a web portal to freely access research data. It allows the research community to search for useful resources to further their own work. Including the ability to download subsets (i.e., temporal, geographical extents) of a larger dataset.
-
-## CRON Jobs Data Flow
-
-This is the flow of the data for research projects such as CTD and Mooring data. The information is recorded on a regular interval by sensors, for example, a Mooring. This is stored on a database on a local machine. That is then transferred to Niwa's central database, which aggregates all the field data into a single place. We then construct a cronjob, which ensures the NZODN Postgres database is updated each day, with the most recent data.
-
-![CRON Jobs Data Flow Diagram](https://user-images.githubusercontent.com/18411037/106079425-10c23700-617a-11eb-8cd9-c2f215e4569e.png) 
