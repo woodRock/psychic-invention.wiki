@@ -103,6 +103,21 @@ We spoke the the service desk regarding our ticket #8. The lack of documentation
 - aim for end of April - **BEFORE** the end of the financial year
 - email Glenn, how to add Filters (i.e., Temporal Extent, Depth) on NZODN
 
+![Diagram for Flow of Data with Cron Job](https://imgur.com/ijKCchv)
 
+```puml
+@startuml
+
+rectangle SourceData <<Mooring>>
+database Local <<Field>>
+database Central <<Niwa>>
+database NZODN <<Welimos>>
+
+SourceData -> Local : ingested
+Local -> Central : automated
+Central -> NZODN : CRON job
+
+@enduml
+```
 
 
