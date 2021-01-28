@@ -1,3 +1,9 @@
+## Data Flow
+
+This is the flow of the data for research projects such as CTD and Mooring data. The information is recorded on a regular interval by sensors, for example, a Mooring. This is stored on a database on a local machine. That is then transferred to Niwa's central database, which aggregates all the field data into a single place. We then construct a cronjob, which ensures the NZODN Postgres database is updated each day, with the most recent data.
+
+![CRON Jobs Data Flow Diagram](https://user-images.githubusercontent.com/18411037/106079425-10c23700-617a-11eb-8cd9-c2f215e4569e.png) 
+
 ## cron
 
 The software utility [cron](https://en.wikipedia.org/wiki/Cron) was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
