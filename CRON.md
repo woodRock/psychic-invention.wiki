@@ -2,11 +2,11 @@
 
 The software utility cron was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
 
-Cron is most suitable for scheduling repetitive tasks. In our case, we ingest data from the moorings once a day. We need to check the central databases, which contains mooring data, and update the existing database on NZODN to include the new record. 
+Cron is most suitable for scheduling repetitive tasks. In our case, we ingest data from the moorings once a day. We need to check the central databases, which contains mooring data and update the existing database on NZODN to include the new record. 
 
 ## crontab
 
-The frequency at which a cronjob is run depends on the `crontab` (cron table) file. This is a configuration file that specifies scripts to be run on a schedule. All the `crontab` files are stored in a directory where the cron `daemon` is kept. Users can have their own crontab files, and there is usually a system-wide contrab file located in the `/etc` or a sub directory of `/etc`. This file can only be edited by system administrators \[1\].
+The frequency at which a cronjob is run depends on the `crontab` (cron table) file. This is a configuration file that specifies scripts to be run on a schedule. All the `crontab` files are stored in a directory where the cron `daemon` is kept. Users can have their own crontab files, and there is usually a system-wide contrab file located in the `/etc` or a subdirectory of `/etc`. This file can only be edited by system administrators \[1\].
 
 ```
 # ┌───────────── minute (0 - 59)
@@ -22,6 +22,8 @@ The frequency at which a cronjob is run depends on the `crontab` (cron table) fi
 
 Each line of a crontab starts with five fields. These fields are used to represent the time schedule for the command to be run.
 
+Online tools \[2\] exist to easily calculate this seemingly cryptic language, much like regex, sometimes recall vs. recognition is important, we must recognise this is a niche skill and outsource knowledge when convenient.
+
 ## Examples
 
 The example below clears the Apache error log at one minute past midnight (00:01) every day.
@@ -30,7 +32,7 @@ The example below clears the Apache error log at one minute past midnight (00:01
 1 0 * * * printf "" > /var/log/apache/error_log
 ```
 
-This example runs a shell script called export_dump.sh at 23:45 (11:45pm) every Saturday.
+This example runs a shell script called export_dump.sh at 23:45 (11:45 pm) every Saturday.
 
 ```
 45 23 * * 6 /home/oracle/scripts/export_dump.sh
@@ -53,7 +55,7 @@ Some other examples include
 |Entry|Description|Equivalent to|
 |---|---|---|
 |`@yearly (or @annually)`|Run once a year at midnight of 1 January|`0 0 1 1 *`|
-|`@monthly`|Run once a month ad midnight of the first day of the month|`0 0 1 * *`|
+|`@monthly`|Run once a month at midnight of the first day of the month|`0 0 1 * *`|
 |`@weekly`|Run once a week at midnight on Sunday morning|`0 0 * * 0`|
 |`@daily (or @midnight)`|Run once a day at midnight|`0 0 * * *`|
 |`@hourly`|Run once an hour at the beginning of the hour|`0 * * * *`|
@@ -61,13 +63,50 @@ Some other examples include
 
 ## Permission
 
-There are two files that effect the permissions for executing cron jobs.
+There are two files that affect the permissions for executing cron jobs.
 - `/etc/cron.allow` - if file exists, it contains a list of users allowed to use cron jobs
 - `/etc/cron.deny` - if `cron.allow` does not exist, this becomes a blacklist, all other users are permitted
 
-If neither of these files exist, either only the super user can use cron jobs, or every user can.
+If neither of these files exists, either only the superuser can use cron jobs, or every user can.
 
+## Tutorial 
+
+We can edit CRON jobs for our user using this command:
+
+```
+crontab -e
+```
+
+Take the cronjob below, which appends the string "Hello World" to a log file in our `/tmp` directory, once a every minute.
+
+```
+* *    * * *    echo "Hello World!" >> /tmp/test.log
+```
+
+We then wait a couple of minutes for these messages to build up. Then check the log file.
+
+```
+cat /tmp/test.log
+```
+
+After 4 minutes have passed, the output should be something similar to this:
+
+```
+Hello World
+Hello World
+Hello World
+Hello World
+```
+This verifies that our cronjob is working for our user.
+
+Finally, to stop the cronjob from running forever, we execute the command below. This clears all of the cronjobs for the current user \[3\].
+
+```
+crontab -r
+```
 
 ## References
 
 \[1\] - cron, [Wikipedia](https://en.wikipedia.org/wiki/Cron)
+\[2\] - crontab [guru](https://crontab.guru/)
+\[3\] - A Beginners Guide to Cron Jobs, [ostechnix](https://ostechnix.com/a-beginners-guide-to-cron-jobs/)
