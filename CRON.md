@@ -107,6 +107,6 @@ crontab -r
 
 ## References
 
-- \[1\] - cron, [Wikipedia](https://en.wikipedia.org/wiki/Cron)
-- \[2\] - crontab [guru](https://crontab.guru/)
-- \[3\] - A Beginners Guide to Cron Jobs, [ostechnix](https://ostechnix.com/a-beginners-guide-to-cron-jobs/)
+- \[1\] - Cron, [Wikipedia](https://en.wikipedia.org/wiki/Cron)
+- \[2\] - Crontab [Guru](https://crontab.guru/)
+- \[3\] - A Beginners Guide to Cron Jobs, [OstechNix](https://ostechnix.com/a-beginners-guide-to-cron-jobs/)
