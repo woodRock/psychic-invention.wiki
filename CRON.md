@@ -1,0 +1,73 @@
+## cron
+
+The software utility cron was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
+
+Cron is most suitable for scheduling repetitive tasks. In our case, we ingest data from the moorings once a day. We need to check the central databases, which contains mooring data, and update the existing database on NZODN to include the new record. 
+
+## crontab
+
+The frequency at which a cronjob is run depends on the `crontab` (cron table) file. This is a configuration file that specifies scripts to be run on a schedule. All the `crontab` files are stored in a directory where the cron `daemon` is kept. Users can have their own crontab files, and there is usually a system-wide contrab file located in the `/etc` or a sub directory of `/etc`. This file can only be edited by system administrators \[1\].
+
+```
+# ┌───────────── minute (0 - 59)
+# │ ┌───────────── hour (0 - 23)
+# │ │ ┌───────────── day of the month (1 - 31)
+# │ │ │ ┌───────────── month (1 - 12)
+# │ │ │ │ ┌───────────── day of the week (0 - 6) (Sunday to Saturday;
+# │ │ │ │ │                                   7 is also Sunday on some systems)
+# │ │ │ │ │
+# │ │ │ │ │
+# * * * * * <command to execute>
+```
+
+Each line of a crontab starts with five fields. These fields are used to represent the time schedule for the command to be run.
+
+## Examples
+
+The example below clears the Apache error log at one minute past midnight (00:01) every day.
+
+```
+1 0 * * * printf "" > /var/log/apache/error_log
+```
+
+This example runs a shell script called export_dump.sh at 23:45 (11:45pm) every Saturday.
+
+```
+45 23 * * 6 /home/oracle/scripts/export_dump.sh
+```
+
+Note: It is also possible to specify `*/n` t run for every _n_-th interval of time.
+
+The output below would write "hello world" to standard output every 5th minute of every first, second, and third hour (i.e., 01:00, 01:05, 01:10, up until 03:55).
+
+```
+*/5 1,2,3 * * * echo hello world
+```
+
+## Marcos
+
+Some cron implementations support non-standard macro definitions. For example, `@reboot` configures a job to run once the daemon is started. Cron is rarely restarted, so this macro corresponds to when the machine is rebooted. In some Debian distributions this behaviour is enforced, where restarting cron will not run the `@reboot` jobs.
+
+Some other examples include
+
+|Entry|Description|Equivalent to|
+|---|---|---|
+|`@yearly (or @annually)`|Run once a year at midnight of 1 January|`0 0 1 1 *`|
+|`@monthly`|Run once a month ad midnight of the first day of the month|`0 0 1 * *`|
+|`@weekly`|Run once a week at midnight on Sunday morning|`0 0 * * 0`|
+|`@daily (or @midnight)`|Run once a day at midnight|`0 0 * * *`|
+|`@hourly`|Run once an hour at the beginning of the hour|`0 * * * *`|
+|`@reboot`|Run at startup| `n\a`|
+
+## Permission
+
+There are two files that effect the permissions for executing cron jobs.
+- `/etc/cron.allow` - if file exists, it contains a list of users allowed to use cron jobs
+- `/etc/cron.deny` - if `cron.allow` does not exist, this becomes a blacklist, all other users are permitted
+
+If neither of these files exist, either only the super user can use cron jobs, or every user can.
+
+
+## References
+
+\[1\] - cron, [Wikipedia](https://en.wikipedia.org/wiki/Cron)
