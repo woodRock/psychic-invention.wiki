@@ -99,7 +99,7 @@ Hello World
 ```
 This verifies that our cronjob is working for our user.
 
-Finally, to stop the cronjob from running forever, we execute the command below. This clears all of the cronjobs for the current user \[3\].
+Finally, to stop the cronjob from running forever, we execute the command below. This clears all of the cronjobs for the current user.
 
 ```
 crontab -r
