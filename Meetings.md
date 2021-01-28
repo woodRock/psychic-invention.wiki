@@ -76,11 +76,33 @@ We spoke the the service desk regarding our ticket #8. The lack of documentation
 
 - The rasters did no have projections set, so the zipfile needs to be updated
 - same folder as previous, needs to be moved to the publish directory when updated
-- raise a ticket for the security explot on the GeoServer page
+- raise a ticket for the security exploit on the GeoServer page
 - add a geometry polygon representing the bounding box to the `bio.biological_map` table 
-- use MakeEnvelop to insert a rectangular polygon
+- use MakeEnvelope to insert a rectangular polygon
 - min(long), min(lat), max(long), max(lat)
 - need to make a business to invoice NIWA for work
+
+## 2021-01-28
+- data updates constantly
+- CTD data is a good example
+- Uses a CRON job to migrate data to NZODN
+- register as a private individual, invoice for GST, use the same IRD number
+- locate the data on the network (internal or external) 
+- Di-militarized Zone (DMZ)
+- Brett Grant is the key person for this dataset
+- PGPass can be used to connect to a database in the script 
+- Set an environment variable in the script with the password in it
+- CRON job runs as a non-standard user, may not have a home directory, use the environment variable
+- look into the existing CRON job
+- use logs for debugging, echo output for CRON to a log file
+- `2 10 * * *` - minutes hours days weeks months
+- it may not necessarily pick up all the environment, hard code all file paths in full
+- credentials for the database for testing purposes
+- update `pg_hba.conf` so we can connect from central to NZODN and vice versa
+- CRON job is on the wellimos server, the data is _pulled_ not _pushed_.
+- aim for end of April - **BEFORE** the end of the financial year
+- email Glenn, how to add Filters (i.e., Temporal Extent, Depth) on NZODN
+
 
 
 
