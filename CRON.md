@@ -1,6 +1,6 @@
 ## cron
 
-The software utility cron was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
+The software utility [cron](https://en.wikipedia.org/wiki/Cron) was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
 
 Cron is most suitable for scheduling repetitive tasks. In our case, we ingest data from the moorings once a day. We need to check the central databases, which contains mooring data and update the existing database on NZODN to include the new record. 
 
@@ -22,7 +22,7 @@ The frequency at which a cronjob is run depends on the `crontab` (cron table) fi
 
 Each line of a crontab starts with five fields. These fields are used to represent the time schedule for the command to be run.
 
-Online tools \[2\] exist to easily calculate this seemingly cryptic language, much like regex, sometimes recall vs. recognition is important, we must recognise this is a niche skill and outsource knowledge when convenient.
+[Online](https://crontab.guru/) tools exist to easily calculate this seemingly cryptic language, much like regex, sometimes recall vs. recognition is important, we must recognise this is a niche skill and outsource knowledge when convenient.
 
 ## Examples
 
@@ -69,7 +69,7 @@ There are two files that affect the permissions for executing cron jobs.
 
 If neither of these files exists, either only the superuser can use cron jobs, or every user can.
 
-## Tutorial 
+## [Tutorial](https://ostechnix.com/a-beginners-guide-to-cron-jobs/)
 
 We can edit CRON jobs for our user using this command:
 
@@ -104,9 +104,3 @@ Finally, to stop the cronjob from running forever, we execute the command below.
 ```
 crontab -r
 ```
-
-## References
-
-- \[1\] - Cron, [Wikipedia](https://en.wikipedia.org/wiki/Cron)
-- \[2\] - Crontab [Guru](https://crontab.guru/)
-- \[3\] - A Beginners Guide to Cron Jobs, [OstechNix](https://ostechnix.com/a-beginners-guide-to-cron-jobs/)
