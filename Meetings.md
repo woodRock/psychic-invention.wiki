@@ -102,3 +102,42 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - CRON job is on the wellimos server, the data is _pulled_ not _pushed_.
 - aim for the end of April - **BEFORE** the end of the financial year
 - email Glenn, how to add Filters (i.e., Temporal Extent, Depth) on NZODN
+
+## 2021-02-10
+
+- [ ] Where can the data be stored if not on ftp server? 
+- [ ] sftp seems to be the solution, who would need access (requires a private key and IT to set it up)
+- [ ] This is the location where we would pull the data from.
+- [ ] Folder should be name meaningful, such as “Oceanographic_CTD” 
+- [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
+- [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
+- [ ] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
+- [ ] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
+
+
+- NZODN crashed, will raise ticket to restart the Apache/GeoServer/GeoNetwork services on the server
+- As soon as this is fixed Susi will publish the dataset
+- NIWA is stopping using FTP, moving to SFTP for a security reasons
+- find the existing cronjob, and see how it connects to the FTP currently, `katipo` - server it is passed from
+- look into cronjobs that can run an SFTP transfer
+- we need a generic account, with a private/public account, store keys in `.ssh` directory
+- `ssh-copy-id` the key to `katipo`, then run `sftp` rather than `ftp`.
+- similar to the tutorial described [here](https://www.ssh.com/ssh/copy-id)
+- request a dedicated user in a ticket to IT, rather than using the `robot`
+- Brett has an automated script that spits a copy on to the `FTP` server
+- He needs clarification on how to set up a keys, to automate the transfer to the `SFTP`
+- batch-jobs of that transfer for historic dataset, and also ingest new data 
+- there are several staff how may be trying to copy the data to the `SFTP`
+- currently only the file that needs to be ingested, gets written to `FTP`
+- perhaps, meeting with IT on `FTP` versus `SFTP`
+- `sudo` into the `robot` user, check the `crontab`, and see what script is being run once a day
+- `/home/robot/aodn/import/mooring/bin/loadMooringData.sh`
+- error trapping technique to `.dat2` and `.dat3` to check for formatting
+- use a checksum to check for impartial transfer 
+- files will not disappear on the mooring end, if they have not been ingested
+- I need root privileges to `root` or move the cronjob to be run on the `robot` crontab
+- look into the `loadMooringData.sh` and `loadAllMooringData.sh` to see how the FTP and PSQL parts of these scripts works.
+
+
+
+
