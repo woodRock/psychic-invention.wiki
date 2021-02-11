@@ -16,17 +16,43 @@ ssh-keygen
 
 Then we must copy our public key to the server. The copying may ask for a password. 
 
-```
-ssh-copy-id -i ~/.ssh/mykey user@host
+```bash
+$ ssh-copy-id -i ~/.ssh/mykey user@host
 ```
 
 Now we can test our key has been created by trying to SSH to the server. This will automatically look in our `.ssh` folder if it exists, for our public key.
 
-```
-ssh user@host
+```bash
+$ ssh user@host
 ```
 
 We only ever send our public key to the server, we keep our private key a secret, and do not share it with anyone. Treat this like a password.
+
+### SFTP Linux Command
+
+`sftp` is a command that can be used directly in the Linux terminal. [Tutorial](https://linuxize.com/post/how-to-use-linux-sftp-command-to-transfer-files/)
+
+To connect to a SFTP server simply execute this:
+
+```bash
+$ sftp remote_username@server_ip_or_hostname
+```
+
+If the ssh keys have been generated correctly and copied to the server the user should not be prompted for a password.
+
+Once connected to the server, it functions very similarly to the `ftp` command. Typing `help` will produce a list of all the possible commands and their description.
+
+To download a file, say `example.txt` from the server to the client, execute the following command:
+
+```bash
+sftp> get example.txt
+```
+
+Then to close the SFTP connection the user must say good bye.
+
+```bash
+sftp> bye
+```
 
 ## Appendix
 
