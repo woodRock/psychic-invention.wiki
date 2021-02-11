@@ -16,6 +16,4 @@ This project occurs on an ongoing basis, as a State-Owned Enterprise (SOE) and R
 
 - [Minutes of the Meetings](/woodRock/psychic-invention/wiki/meetings)
 
-## Overview
-
 
