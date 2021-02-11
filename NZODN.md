@@ -4,9 +4,9 @@
 - [GeoServer](http://geoserver.org/) - a user interface to configure and host a Web Map Service.
 - [GeoNetwork](https://geonetwork-opensource.org/) - a user interface to configure and host a Metadata Catalogue.
 
-![NZODN Diagram](https://user-images.githubusercontent.com/18411037/101867619-72394100-3be0-11eb-92e3-76085fc3a9a8.png)
+We discuss each of those components in greater detail below. Including definitions, background, and their specific role in the NZODN workflow.
 
-We discuss each of those components in greater detail below. Including definitions, background, and their specific role in the NZODN worflow.
+![NZODN Diagram](https://user-images.githubusercontent.com/18411037/101867619-72394100-3be0-11eb-92e3-76085fc3a9a8.png)
 
 ### Zip Folder
 
