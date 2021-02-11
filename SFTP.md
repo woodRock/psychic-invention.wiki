@@ -2,7 +2,7 @@
 
 [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol), which stands for SSH File Transfer Protocol or Secure File Transfer Protocol. This is a secure version of [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) that uses [SSH](https://en.wikipedia.org/wiki/SSH_(Secure_Shell)) to transfer files remotely. The IT department prefers, for the sake of security, to use the SFTP protocol instead, due to security vulnerabilities. 
 
-In order to use SSH, the users need to have a have generated an SSH key. The public key of the client needs to be on the list of known hosts for the server. If not, the client will not be able to authenticate their SSH connection with the server. In order to design for reuse, it is wise to create a [service account](https://github.com/woodRock/psychic-invention/issues/22) with its own SSH keys, to perform the automated data ingestion, rather than exposing a the public key of an individual user.
+In order to use SSH, the users need to have a have generated an SSH key. The public key of the client needs to be on the list of known hosts for the server. If not, the client will not be able to authenticate their SSH connection with the server. In order to design for reuse, it is wise to create a service account with its own SSH keys, to perform the automated data ingestion, rather than exposing a the public key of an individual user.
 
 The [OpenSSH](https://www.openssh.com/) software package for Linux systems, allows us to perform all the necessary steps required to establish an SSH connection. [Here](https://www.ssh.com/ssh/copy-id) is the tutorial for that process.
 
