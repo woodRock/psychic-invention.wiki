@@ -6,6 +6,7 @@
 - [Minutes of the Meetings](/woodRock/psychic-invention/wiki/meetings)
 - [CRON](/woodRock/psychic-invention/wiki/CRON)
 - [NZODN](/woodRock/psychic-invention/wiki/NZODN)
+- [SFTP](https://github.com/woodRock/psychic-invention/wiki/SFTP)
 
 ## Overview
 
