@@ -4,6 +4,8 @@
 - [GeoServer](http://geoserver.org/) - a user interface to configure and host a Web Map Service.
 - [GeoNetwork](https://geonetwork-opensource.org/) - a user interface to configure and host a Metadata Catalogue.
 
+![NZODN Diagram](https://user-images.githubusercontent.com/18411037/101867619-72394100-3be0-11eb-92e3-76085fc3a9a8.png)
+
 We discuss each of those components in greater detail below. Including definitions, background, and their specific role in the NZODN worflow.
 
 ### Zip Folder
@@ -25,7 +27,3 @@ The zip folder contains the public-facing data that can be downloaded. We store 
 ### NZODN
 
 [NZODN](https://nzodn.nz/), is a fork of the open-source [https://github.com/aodn](https://github.com/aodn). This utilizes open-source tools with best practise OGC standards to create a web portal to freely access research data. It allows the research community to search for useful resources to further their own work. Including the ability to download subsets (i.e., temporal, geographical extents) of a larger dataset.
-
-### System Diagram
-
-![NZODN Diagram](https://user-images.githubusercontent.com/18411037/101867619-72394100-3be0-11eb-92e3-76085fc3a9a8.png)
