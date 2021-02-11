@@ -1,6 +1,6 @@
 # NZODN Data Ingestion
 
-This project involves ingesting datasets into the [New Zealand Ocean Data Network](https://nzodn.nz/). 
+Ingesting data into the [New Zealand Ocean Data Network](https://nzodn.nz/). 
 
 The data comes from various proprietary instruments in the field. So there is little standard or consistency across the format that the data may come. This makes complete automation of the process difficult. However, new data that need to be ingested may have similar formats to existing data sets. We can glean inspiration for how to approach new datasets, from the existing datasets on the NZODN. 
 
