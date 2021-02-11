@@ -1,11 +1,3 @@
-## Data Flow
-
-This is the flow of the data for research projects such as CTD and Mooring data. The information is recorded on a regular interval by sensors, for example, a Mooring. This is stored on a database on a local machine. That is then transferred to Niwa's central database, which aggregates all the field data into a single place. We then construct a cronjob, which ensures the NZODN Postgres database is updated each day, with the most recent data.
-
-![CRON Jobs Data Flow Diagram](https://user-images.githubusercontent.com/18411037/106079425-10c23700-617a-11eb-8cd9-c2f215e4569e.png) 
-
-## cron
-
 The software utility [cron](https://en.wikipedia.org/wiki/Cron) was developed at AT&T and Bell Labs. It is often referred to as a cron job. This utility provides a time-based scheduler on Linux systems. It can be used to run a script at specific times, repeatedly. For example, we could check for updates on the for the `apt` package _once_ a week \[1\]. 
 
 Cron is most suitable for scheduling repetitive tasks. In our case, we ingest data from the moorings once a day. We need to check the central databases, which contains mooring data and update the existing database on NZODN to include the new record. 
@@ -110,3 +102,63 @@ Finally, to stop the cronjob from running forever, we execute the command below.
 ```
 crontab -r
 ```
+
+## Data Flow
+
+This is the flow of the data for research projects such as CTD and Mooring data. The information is recorded on a regular interval by sensors, for example, a Mooring. This is stored on a database on a local machine. That is then transferred to Niwa's central database, which aggregates all the field data into a single place. We then construct a cronjob, which ensures the NZODN Postgres database is updated each day, with the most recent data.
+
+![CRON Jobs Data Flow Diagram](https://user-images.githubusercontent.com/18411037/106079425-10c23700-617a-11eb-8cd9-c2f215e4569e.png) 
+
+## NZODN Example
+
+This is the crontab from the NZODN server. This is on the crontab of the root user of Wellimos. 
+
+```bash
+#Schedule a daily import for mooring data. Get don't expect new data
+#most days, but when there is data we want it imported as soon as possible
+2 10 * * * robot /home/robot/aodn/import/mooring/bin/loadAllMooringData.sh -c /home/robot/aodn/import/mooring/config/prod.ini >> /tmp/nzodn-mooring-import.log
+```
+
+It runs everyday, at 2 minutes past 10. The 2 minute offset is to ensure that not all cron jobs are run at the same time on a server. That would put unnecessary strain on the existing server, and require additional compute for a very short amount of time, and no need for that power the rest of the time. 
+
+The crontab executes a bash script with the `robot` user. This is a service account used by NZODN for automated processes. It has permission to read and write to directories, such as the `/data/niwa/publish` that exposes files to [NZODN](https://github.com/woodRock/psychic-invention/wiki/NZODN) FTP server.
+
+This script takes in a configuration file `prod.ini` which specifies that parameters to the bash script `loadAllMooringData.sh`. Using a configuration file makes avoids hard-coding, and makes this script re-usable in the future for other purposes. A non-technical user can easily adjust the configuration, without needing to have an understanding of the implementation details of the program. The appendix gives an example a configuration file.
+
+The output of the bash script is appended to a log file `/tmp/nzodn-mooring-import.log`. Such that any runtime errors, executions, or unintended side affects can be reviewed in future. We use the `tmp` directory, such that we don't keep erroneous log files that are no longer relevant for extended amounts of time. These would be a waste of disk space. We use the append command `>>`, since we do not want to overwrite the existing file entirely each time an ingestion is performed. In the event of a catastrophic error, we would have four days to review the log files.
+
+## Appendix
+
+### Configuration File example
+
+This is an example of the kind of configuration file `prod.ini` which is passed as an argument to our bash script that loads the mooring data. Sensitive details are obfuscated for obvious security reasons.
+
+```
+[source]
+type=ftp
+server=ftp.niwa.co.nz
+directory=incoming/AODN/Moorings_data
+fileglob=*\.DAT3
+user=FAKE_NAME_HERE
+password=NOT_SO_FAST_BUCKO
+
+[aodn]
+directory=/data/niwa/publish/mooring
+server=localhost
+database=database
+user=FAKE_NAME_HERE
+password=NOT_SO_FAST_BUCKO
+```
+
+### Log Files
+
+By running `cat /tmp/nzodn-mooring-import.log` we can see the contents of the ingestion log files:
+
+```
+[2021/02/08 10:02:01] INFO    : Fetching data
+[2021/02/09 10:02:01] INFO    : Fetching data
+[2021/02/10 10:02:02] INFO    : Fetching data
+[2021/02/11 10:02:01] INFO    : Fetching data
+```
+
+Here we see that the ingestion process has been completed for the past consecutive four days, with no further previous records. This is because the `/tmp` directory is cleared every four days (I assume).
