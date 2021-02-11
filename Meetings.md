@@ -137,7 +137,6 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - files will not disappear on the mooring end, if they have not been ingested
 - I need root privileges to `root` or move the cronjob to be run on the `robot` crontab
 - look into the `loadMooringData.sh` and `loadAllMooringData.sh` to see how the FTP and PSQL parts of these scripts works.
-
-
+- write the first invoice by the mid-March
 
 
