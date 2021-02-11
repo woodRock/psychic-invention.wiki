@@ -8,10 +8,10 @@ This project occurs on an ongoing basis, as a State-Owned Enterprise (SOE) and R
 
 ## Wikis
 
-- [Datasets](/wiki/Datasets)
+- [Datasets](/woodRock/psychic-invention/wiki/Datasets)
 - [CRON](/woodRock/psychic-invention/wiki/CRON)
 - [NZODN](/woodRock/psychic-invention/wiki/NZODN)
-- [SFTP](https://github.com/woodRock/psychic-invention/wiki/SFTP)
+- [SFTP](woodRock/psychic-invention/wiki/SFTP)
 
 ## Time keeping
 
