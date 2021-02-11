@@ -1,12 +1,8 @@
-# NZODN
-
 [NZODN](https://nzodn.nz/), is a web application that can be used to display and download spatial data and scientific research. This software utilizes multiple components to accomplish this. Those components are:
 
 - [PostgreSQL](https://www.postgresql.org/docs/13/app-psql.html) - a Relational Database Management System.
 - [GeoServer](http://geoserver.org/) - a user interface to configure and host a Web Map Service.
 - [GeoNetwork](https://geonetwork-opensource.org/) - a user interface to configure and host a Metadata Catalogue.
-
-## Components
 
 We discuss each of those components in greater detail below. Including definitions, background, and their specific role in the NZODN worflow.
 
