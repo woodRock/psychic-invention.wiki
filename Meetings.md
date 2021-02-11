@@ -105,10 +105,10 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 
 ## 2021-02-10
 
-- [ ] Where can the data be stored if not on ftp server? 
-- [ ] sftp seems to be the solution, who would need access (requires a private key and IT to set it up)
-- [ ] This is the location where we would pull the data from.
-- [ ] Folder should be name meaningful, such as “Oceanographic_CTD” 
+- [x] Where can the data be stored if not on ftp server? 
+- [x] sftp seems to be the solution, who would need access (requires a private key and IT to set it up)
+- [x] This is the location where we would pull the data from.
+- [x] Folder should be name meaningful, such as “Oceanographic_CTD” 
 - [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
 - [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
 - [ ] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
@@ -139,4 +139,5 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - look into the `loadMooringData.sh` and `loadAllMooringData.sh` to see how the FTP and PSQL parts of these scripts works.
 - write the first invoice by the mid-March
 
+## Questions for next meeting
 
