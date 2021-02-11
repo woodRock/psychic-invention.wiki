@@ -105,15 +105,13 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 
 ## 2021-02-10
 
+Questions to consider:
+
 - [x] Where can the data be stored if not on ftp server? 
 - [x] sftp seems to be the solution, who would need access (requires a private key and IT to set it up)
 - [x] This is the location where we would pull the data from.
 - [x] Folder should be name meaningful, such as “Oceanographic_CTD” 
-- [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
-- [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
-- [ ] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
-- [ ] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
-
+- [x] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
 
 - NZODN crashed, will raise ticket to restart the Apache/GeoServer/GeoNetwork services on the server
 - As soon as this is fixed Susi will publish the dataset
@@ -133,11 +131,15 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - `sudo` into the `robot` user, check the `crontab`, and see what script is being run once a day
 - `/home/robot/aodn/import/mooring/bin/loadMooringData.sh`
 - error trapping technique to `.dat2` and `.dat3` to check for formatting
+- `.dat3` latitude / longitude is on the third line, first entry, in minutes and degrees format
 - use a checksum to check for impartial transfer 
 - files will not disappear on the mooring end, if they have not been ingested
 - I need root privileges to `root` or move the cronjob to be run on the `robot` crontab
 - look into the `loadMooringData.sh` and `loadAllMooringData.sh` to see how the FTP and PSQL parts of these scripts works.
 - write the first invoice by the mid-March
 
-## Questions for next meeting
+## Questions for next meeting!!!
 
+- [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
+- [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
+- [ ] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
