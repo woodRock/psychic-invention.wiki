@@ -1,12 +1,3 @@
-## 2021-03-01
-
-- The SFTP server was called `NZODN@sftp.niwa.co.nz`. This is within the NIWA firewall. So a VPN or internal connection is required. 
-- De-Militarized Zone (DMZ) for all `niwa.co.nz` domains.
-- @Susi has started writing the contract, she will get me to fill out the details when she is ready.
-- Can go to Niwa in person over the mid-trimester break. 
-- Open Source: Discuss within @Brent and read contact with Niwa. 
-- Andrea is attending a conference from home for the week.
-
 ## 2020-08-22
 
 Yesterday at my internship I had a meeting with Susi and Andrea. this was regarding the NZODN Data Ingestion. This involves ingesting a dataset to the GeoServer by Christmas. I will ingest one dataset as work experience. then once successful, I will be contracted to ingest each dataset afterwards.
@@ -152,3 +143,12 @@ Questions to consider:
 - [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
 - [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
 - [ ] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
+
+## 2021-03-01
+
+- The SFTP server was called `NZODN@sftp.niwa.co.nz`. This is within the NIWA firewall. So a VPN or internal connection is required. 
+- De-Militarized Zone (DMZ) for all `niwa.co.nz` domains.
+- @Susi has started writing the contract, she will get me to fill out the details when she is ready.
+- Can go to Niwa in person over the mid-trimester break. 
+- Open Source: Discuss within @Brent and read contact with Niwa. 
+- Andrea is attending a conference from home for the week.
