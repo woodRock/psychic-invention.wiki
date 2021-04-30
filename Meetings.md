@@ -152,3 +152,31 @@ Questions to consider:
 - Can go to Niwa in person over the mid-trimester break. 
 - Open Source: Discuss within @Brent and read contact with Niwa. 
 - Andrea is attending a conference from home for the week.
+
+## 2021-03-26
+
+- Andrea - Upload public key.
+- Log rotate is a command-line utility in Linux that can be used to rotate log files.
+- Once I have access the CTD data should be on the SFTP server.
+- Susi it stretched for time, between now and the end of April. We need to get the first data set in properly before then.
+- Next: Meet next Thursday 1st April from 10.00am - 10.30am.
+
+## 2021-03-30
+
+- Ask Brent --> IP (ownership) of side projects. Susi is 98% sure this not the case. 
+- Google, Oracle, Supreme Court case. 
+- Indemnity insurance - Susi will ask around (could ask Brent?)
+- Change polygon to get in rendering the subset map. 
+- SFTP test folder has the test files for CTD ingestion. 
+- Look at the existing CTD data: 
+  - Susi will find out with CTD data to look at. 
+  - Pretty sure it is since FTP server is no longer working. 
+  - Change FTP to SFTP in ingestion scripts. 
+- Running out of time.
+
+### TODO 
+
+- [ ] Get Polygon working.
+- [ ] Ask Glenn - "specific" questions. 
+- [ ] Cron jobs process working by end of June.
+
