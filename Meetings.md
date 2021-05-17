@@ -180,3 +180,17 @@ Questions to consider:
 - [ ] Ask Glenn - "specific" questions. 
 - [ ] Cron jobs process working by end of June.
 
+## 2021-05-14
+
+- No meeting next week - Susi is too busy. 
+- Schedule meeting for Wednesday 26th, 10:15 am.
+- 2 weeks no meeting, then Wednesday after.
+- Mud, Gravel, CO2 and Sand should be similar to Benthic. 
+- Not clear why the cronjob isn't working on the FTP server. 
+- Maybe corn is working, but FTP is not allowed to look, because of permissions and security settings. 
+- FTP has files that would be deleted after they have been ingested. 
+- Coming into work physically will speed the process up. 
+- Perhaps, better to work on the SFTP since this is the production version. 
+- Could be a rule for the FTP to go through the firewall.
+- Use logging to debug the existing FTP bash script. e.g., Echo to a log file. 
+- IT works by physically bothering people, remote work can be unproductive for efficient collaboration.
