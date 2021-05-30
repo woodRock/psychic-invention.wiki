@@ -1,4 +1,10 @@
-## 2020-08-22
+## 2020-08-22 - First Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Glen, Susi and Jesse
+
+### Notes
 
 Yesterday at my internship I had a meeting with Susi and Andrea. this was regarding the NZODN Data Ingestion. This involves ingesting a dataset to the GeoServer by Christmas. I will ingest one dataset as work experience. then once successful, I will be contracted to ingest each dataset afterwards.
 
@@ -8,7 +14,13 @@ Glenn, who works at Catalyst, was previously in charge of ingesting GIS data fro
 
 (Optional) There is also a possibility of integrating an existing wellmapsrvdev02 Postgres server. This could be used to store the data on. GeoServer is a portal for storing files, and not an RDBMS.
 
-## 2020-10-08
+## 2020-10-08 - In-person Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 The NZODN ingestion project is off to a good start. Andrea and Susi joined me on teams to discuss the details of the job. The project consists of ingesting two datasets to a GeoServer application. Biology and CTD dataset. These have been discussed previously (at the workshop #1).
 
@@ -17,18 +29,24 @@ We now have a port of contact for the technical and scientific aspects of each d
 Andrea has suggested that I come into Niwa twice a week in order to make progress towards this project. Andrea is a Python developer and mentor to me, who will be able to provide guidance towards the best path forward. Ideally, I should meet the deadline of one ingested dataset by Christmas. Today I set up this Github repository to track my progress towards this goal.
 
 
-## 2020-10-26
+## 2020-10-26 - In-person Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 Andrea, Susi and I had a meeting do discuss the progress towards the NZODN project. In this meeting, we discussed the requirements for the project and addressed the questions raised in #4.
 
-### Data Analysis
+#### Data Analysis
 - _CR\_finalforweb.csv_: points for all the datasets.
 - _CR\_Classification_: normal geo tiffs.
 - _final_single_taxon_ensembles_: two folders with 20 rasters.
 - _CV_: confidence layer, the probability of the observation is accurate.
 - _HS_: habitat suitability, the likelihood a taxon lives where it was observed.
 
-### Requirements
+#### Requirements
 - Just need the data-set to be downloaded. A zip file o the whole data-set with a README.
 - Should show up on the NZODN search engine.
 - Includes the metadata for the research.
@@ -36,11 +54,11 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 - Dave Bowden, will provide the finalized zip file, so make sure process is reproducible.
 - Use `zip` for file compression, biologists have a preference for Windows operating system.
 
-### Suggestions 
+#### Suggestions 
 - A blob field in postgres, can be used to store a link to a directory for download.
 - Use a script to replicate the database schema without data, use that as a testing platform.
 
-### Issues raised
+#### Issues raised
 - Emailed Glenn to ask for the NZODN password for the wellimos postgresql.
 - raised a ticked to get this password added to teampass
 - raised a ticket to fix the psql installation on the wellimos server.
@@ -49,7 +67,12 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 
 ## 2020-11-03
 
-### Meeting Notes
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Kevin, Susi and Jesse
+
+### Notes
+
 - The publish folder is owned by the robot user, suggests a dedicated service for uploading data. 
 - Add a folder to `data/niwa/publish` called bio, with r and x permissions 
 - job opportunity with Python - Ask Andrea. Web portal clone for the Pacific Islands. Copy of an Australian system (similar to NZODN)
@@ -63,7 +86,13 @@ We spoke to Kevin to clarify the specifications required for the GeoNetwork [cat
 
 We spoke the service desk regarding our ticket #8. The lack of documentation for the NZODN service provided by a third-party vendor is not ideal. We are making direct changes to a production server. The only backup available is to restart the entire server (which can take a couple of days). However, for now, we will be granted sudo access to use the `robot` user on the `wellimos` server.
 
-## 2020-11-12
+## 2020-11-12 - In-person Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 - Learn how GeoServer is set up on the Wellmos server. It is an open-source application written in Java.
 - Write documentation for how the NZODN, GeoSever, GeoNetwork, has been set up.
@@ -72,7 +101,13 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - Transformed the West bounding box to show as one box on the same screen 
 - Updating the versions of the open-source software that NZODN uses.
 
-## 2020-12-17
+## 2020-12-17 - In-person Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 - The rasters did no have projections set, so the zipfile needs to be updated
 - same folder as previous, needs to be moved to the publish directory when updated
@@ -82,7 +117,14 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 - min(long), min(lat), max(long), max(lat)
 - need to make a business to invoice NIWA for work
 
-## 2021-01-28
+## 2021-01-28 - Teams Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Susi and Jesse
+
+### Notes
+
 - data updates constantly
 - CTD data is a good example
 - Uses a CRON job to migrate data to NZODN
@@ -105,6 +147,10 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 
 ## 2021-02-10
 
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Kevin, Susi and Jesse
+
 Questions to consider:
 
 - [x] Where can the data be stored if not on ftp server? 
@@ -112,6 +158,8 @@ Questions to consider:
 - [x] This is the location where we would pull the data from.
 - [x] Folder should be name meaningful, such as “Oceanographic_CTD” 
 - [x] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
+
+### Notes
 
 - NZODN crashed, will raise ticket to restart the Apache/GeoServer/GeoNetwork services on the server
 - As soon as this is fixed Susi will publish the dataset
@@ -140,11 +188,17 @@ Questions to consider:
 
 ## Questions for next meeting!!!
 
-- [ ] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
-- [ ] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
-- [ ] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
+- [x] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
+- [x] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
+- [x] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
 
-## 2021-03-01
+## 2021-03-01 - Teams Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 - The SFTP server was called `NZODN@sftp.niwa.co.nz`. This is within the NIWA firewall. So a VPN or internal connection is required. 
 - De-Militarized Zone (DMZ) for all `niwa.co.nz` domains.
@@ -153,7 +207,13 @@ Questions to consider:
 - Open Source: Discuss within @Brent and read contact with Niwa. 
 - Andrea is attending a conference from home for the week.
 
-## 2021-03-26
+## 2021-03-26 - Teams Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 - Andrea - Upload public key.
 - Log rotate is a command-line utility in Linux that can be used to rotate log files.
@@ -161,8 +221,12 @@ Questions to consider:
 - Susi it stretched for time, between now and the end of April. We need to get the first data set in properly before then.
 - Next: Meet next Thursday 1st April from 10.00am - 10.30am.
 
-## 2021-03-30
+## 2021-03-30 - Teams Meeting
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Susi and Jesse
 
+### Notes
 - Ask Brent --> IP (ownership) of side projects. Susi is 98% sure this not the case. 
 - Google, Oracle, Supreme Court case. 
 - Indemnity insurance - Susi will ask around (could ask Brent?)
@@ -180,7 +244,13 @@ Questions to consider:
 - [ ] Ask Glenn - "specific" questions. 
 - [ ] Cron jobs process working by end of June.
 
-## 2021-05-14
+## 2021-05-14 - Teams Meeting
+
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Susi and Jesse
+
+### Notes
 
 - No meeting next week - Susi is too busy. 
 - Schedule meeting for Wednesday 26th, 10:15 am.
@@ -194,3 +264,35 @@ Questions to consider:
 - Could be a rule for the FTP to go through the firewall.
 - Use logging to debug the existing FTP bash script. e.g., Echo to a log file. 
 - IT works by physically bothering people, remote work can be unproductive for efficient collaboration.
+
+# 2021-03-04 - Work \w Andrea
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Jesse 
+
+## Notes
+
+- `$# -eq 0` checks if there are no parameters passed to the script.
+- If none, then the usage for the script is displayed to the user. 
+- `&&` implies the RHS is evaluated only if the LHS is true. 
+- `||` implies the RHS is evaluated only if the LHS is false (opposite). 
+- Can connect to the SFTP using Pagegent and WinSCP together. 
+- WinSCP provides a visualisation of the directory structure. 
+- FTP directory for incoming files is `incoming/AODN/Mooring_Data`.
+- Need sudo access to edit the crontab for the root user.
+- Byron is taking over the Catalyst roles for Niwa, he can help us with problems.
+- "etc/cron.d" - is not bound to any user - so it does not belong to any user. 
+- "cron.d" is for system scripts, that may not necessarily belong to a given user. 
+- Move the corn job from the "cron.d" to the _robot_ user (Sylvan has done this). 
+- Plan to work remotely with Andrea on the NZODN - Monday 3 pm till late. 
+- Work in person at Niwa on Wednesday afternoon. 
+- Financial year ends at the end of March. 
+
+### Todo
+
+- [x] Fix the polygon for the biology dataset. 
+- [ ] Get the CTD data ingested using SFTP. 
+- [ ] Convert ingestion to SFTP for existing data streams.
+
+
+
