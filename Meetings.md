@@ -265,7 +265,7 @@ Attendees: Andrea, Susi and Jesse
 - Use logging to debug the existing FTP bash script. e.g., Echo to a log file. 
 - IT works by physically bothering people, remote work can be unproductive for efficient collaboration.
 
-# 2021-03-04 - Work \w Andrea
+## 2021-05-28 - Work \w Andrea
 **Time:** 12:00 - 12:30, 
 **Location:** Niwa
 Attendees: Andrea, Jesse 
@@ -294,5 +294,28 @@ Attendees: Andrea, Jesse
 - [ ] Get the CTD data ingested using SFTP. 
 - [ ] Convert ingestion to SFTP for existing data streams.
 
+## 2021-05-31 - Work \w Andrea
+**Time:** 12:00 - 12:30, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse 
 
+### Notes 
 
+- `getdata()` function is throwing an error.
+- `-a` is deprecated, in a single square bracket it functions as an and binary operator. In double brackets, it checks if a file exists.
+- `touch` creates a file, `chmod 700` makes a file executable to the user. 7 responds to read, write and execute.
+- `rwx------ robot robot` this is the permissions for the file given by the `ls -la` command. 
+- chown - changes the ownership of a file or directory.
+- The `fileglob` tells the script what kind of data it needs, i.e. `*\.DAT3`.
+- Replicated the existing database for testing the `loadAllMooringScript.sh`.
+- Don't want to push changes from our testing to the production environment. 
+- Script stores the FTP files in a temporary directory.
+- `basename` is a utility that removes the path from a file path. 
+- We worked out why the FTP server was no longer working. 
+- The script can't handle nested folders for an ftp `mget`.
+- It expects the same parent directory structure to be present where it copies the data to.
+
+### Todo 
+
+- [x] Email Susi to see what needs to be ingested? 
+- [x] Organise in person meeting next week.
