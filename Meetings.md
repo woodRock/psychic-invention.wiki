@@ -319,3 +319,23 @@ Attendees: Andrea, Jesse
 
 - [x] Email Susi to see what needs to be ingested? 
 - [x] Organise in person meeting next week.
+
+
+## 2021-06-12 - Meeting
+**Time:** 10:15 - 11:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse , Susi
+
+- We have found that the fisheries data scripts. 
+- Should be quite simple to pass as sftp rather than ftp. 
+- DAT3 files that we loaded were examples - they need to be removed from production. 
+- We do not have a test database or development server. 
+- Process: get data via ftp, store in a temporary file, add to database, check if on NZODN.
+- Important to focus on one thing at a time. 
+- Needs to be done by June - July, before the end of the 2021 financial year.
+- Meet with Andrea on 2pm on Tuesday.
+- Wellimos cannot `wget` nzodn.nz.
+- There is a reverse proxy that redirects this URL in the `/etc/hosts`.
+- Sylvian has commented this out for now.
+- Now the `wget` command works in the scripts. 
+- Just need an `.ssh` key for the robot user, so we can sftp from wellimos.
