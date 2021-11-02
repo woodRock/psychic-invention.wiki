@@ -6,15 +6,3 @@ The data comes from various proprietary instruments in the field. So there is li
 
 This project occurs on an ongoing basis, as a State-Owned Enterprise (SOE) and Research Company, [Niwa](https://niwa.co.nz/) has an obligation to publish a certain quota of their research to the public. The process for doing so needs to be well documented and maintained, such that it can easily be replicated by others in the future.
 
-## Wikis
-
-- [Datasets](/woodRock/psychic-invention/wiki/Datasets)
-- [CRON](/woodRock/psychic-invention/wiki/CRON)
-- [NZODN](/woodRock/psychic-invention/wiki/NZODN)
-- [SFTP](woodRock/psychic-invention/wiki/SFTP)
-
-## Time keeping
-
-- [Minutes of the Meetings](/woodRock/psychic-invention/wiki/meetings)
-
-
