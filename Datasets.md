@@ -19,6 +19,18 @@ A CTD device’s primary function is to detect how the conductivity and temperat
 - this is generated on a on-going basis 
 - uses [cron](https://github.com/woodRock/psychic-invention/wiki/CRON) jobs to ingest the data each day
 
+# Oceanographic
+
+- [ ] TODO 
+
+# Chemical Anaylsis 
+
+- [ ] TODO 
+
+# Benthic (2) 
+
+- [ ] TODO
+
 # WinSCP 
 
 - TODO Expand \w screenshots. 
