@@ -339,3 +339,88 @@ Attendees: Andrea, Jesse , Susi
 - Sylvian has commented this out for now.
 - Now the `wget` command works in the scripts. 
 - Just need an `.ssh` key for the robot user, so we can sftp from wellimos.
+
+## 2021-06-17 - Work
+**Time:** 12:00 - 18:00, 
+**Location:** Remote
+Attendees: Jesse
+
+- backup mooring folder, test in production.
+- `fisheries` already has ingestion process. 
+
+## 2021-06-18 - Work with Andrea
+**Time:** 10:15 - 11:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse 
+
+- Work with Andrea onwards. 
+- Need to remove everything from testing on the production database.
+- `wellimos` is not able to connect to the internet outside of Niwa intranet (i.e. `ping google.com`)
+- IP address is within the DMZ. 
+- There is a local record in the `etc/hosts` that redirects with a reverse proxy. Once removed, the `wget` command works. 
+- SFTP works on Andrea's machine, all we need is an SSH key for `wellimos`.
+
+## 2021-06-22 - Meeting
+**Time:** 12:00 - 18:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse 
+
+- Fisheries datasteam working on SFTP. 
+- Moorings datasteam working on SFTP. 
+- [ ] TODO oceanographic
+- NZODN web portal down! 
+  - Failed to reaad XML script somewhere (same bug as before)
+- Not likely due to our work in the ingestion. 
+- Finish project by end of financial year, June 30th. 
+- Copy schema, scopy scripts, metadata record, wms, etc... 
+
+## 2021-06-28- Meeting
+**Time:** 10:15 - 11:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse , Susi
+
+- Copied schema from NZODN CTD - renamed a new schema called `oceanographic`
+- Copied the mooring scripts into a new folder called oceanographic. 
+- Renamed scripts in the bin folder. 
+- Works up until the verification part of the script.
+  - "The varaible __ is missing from the variable definition file: path/to/file"
+- Measurements are stored as an hstore, a dictionary of key value pairs. 
+- Perhaps, do not have to be hardcoded into the schema, just he `MooringACIIDef.txt` file. 
+- Null value in the column `collection_id`, violates not null key constraint. 
+- May need values/tuples from the `datasource_type`, not just the schema. 
+- Tables used: collection, instrument, location, datasource_type. 
+- Works now, with the copied tables, it needed the collection table, in order to insert the values correctly.
+- `insert (4, 'oceanographic','Niwa oceanographic CTD dataset')`
+
+- It works, changed the script from Glen, it creates a materialized view and applied this to the oceanographic dataset. 
+- robot user needs access to the Postgres database, or instead let it log in as an appropriate user that can create the views. 
+- Added the create materialized views method to the end of the `oceanographic/loadOceanographicData.sh` script. 
+- Change script to only update the materialized views after full ingestion, not just after each file (wasteful to do this previous way)\
+- `[DAT|dat]*` is important to allow ingestion for any type of data file. 
+
+## 2021-07-30 - Meeting
+**Time:** 10:15 - 11:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse , Susi
+
+- It had a problem with HTTP/HTTPS redirect through the reverse proxy. 
+- IPENZ contract for next data ingestion. 
+- Aim to publish oceanographic dataset by new week - on NZODN. 
+- Dave Bowden - has another dataset in the same format as previous Benthic. 
+- Try to parameterize and document the script. 
+- Change zip file to "Benthic Biological Dataset Chatham" - better naming conventions.
+
+## 2021-11-02 - Meeting
+**Time:** 10:15 - 11:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Jesse , Susi, Kevin
+
+- Two datasets: (1) Biological, (2) Chemical analysis
+- Give Susi the map name, and she can add it to the metadata on Geonetwork. 
+- (1) done by this Friday. 
+- Chemical Analysis:
+  - more complicated, each station is a point.
+  - should return its own seperate data file.
+  - processing needed - done by scripting.
+- Thursday 12-3pm 4th November - show Andrea the NZODN process. 
+- Meeting at some point (same day^) between 12pm - 2pm.
