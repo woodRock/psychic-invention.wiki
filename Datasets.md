@@ -29,6 +29,8 @@ A CTD device’s primary function is to detect how the conductivity and temperat
 
 # Chemical Analysis 
 
+The New Zealand offshore seabed hosts diverse resources including phosphate rich rocks. Phosphate rock deposits on the Chatham Rise have been the focus of previous investigations into their composition and mining potential; however, the diversity of the geochemistry of phosphate deposits, including their wider distribution beyond the Chatham Rise, their trace metal budget, and potential for ecotoxicity, remain poorly characterised. This study addresses some of these gaps by presenting a geochemical investigation, including trace metals, for a range of phosphate nodules from across the Chatham Rise, Bollons Seamount and offshore southeastern South Island. Elutriate and reconnaissance bioaccumulation experiments provide insights into the potential for ecotoxic trace metal release and effects on biota should sediment disturbance through mining activities occur ([source](https://researcharchive.vuw.ac.nz/xmlui/handle/10063/7706))
+
 The chemical dataset can be found [here](https://github.com/woodRock/psychic-invention/blob/main/NZPhophoriteGeochemistry.csv). This contains NZ Phophorite Geochemistry readings. The data is an XSLX file that has been transposed into a CSV file. Each row contains a station, coordinates and its respective measurements.
 
 # Benthic (2) 
