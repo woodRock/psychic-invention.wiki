@@ -54,6 +54,13 @@ Then to close the SFTP connection the user must say good bye.
 sftp> bye
 ```
 
+## WinSCP 
+
+- TODO Expand \w screenshots. 
+- Use Paegent for ssh-rsa key. 
+- My SSH key works for NZODN. 
+- Use WinSCP to connect to the server.
+- Visualization of directory structure.
 
 ## Appendix
 
