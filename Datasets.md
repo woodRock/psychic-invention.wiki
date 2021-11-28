@@ -27,9 +27,9 @@ A CTD device’s primary function is to detect how the conductivity and temperat
 
 [Published](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=44&currTab=simple) dataset
 
-# Chemical Anaylsis 
+# Chemical Analysis 
 
-- [ ] TODO 
+The chemical dataset can be found [here](https://github.com/woodRock/psychic-invention/blob/main/NZPhophoriteGeochemistry.csv). This contains NZ Phophorite Geochemistry readings. The data is an XSLX file that has been transposed into a CSV file. Each row contains a station, coordinates and its respective measurements.
 
 # Benthic (2) 
 
