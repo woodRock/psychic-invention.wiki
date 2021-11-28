@@ -14,7 +14,7 @@ Biodiversity is the variety and variability of life on Earth. Biodiversity is ty
 
 # CTD
 
-A CTD device’s primary function is to detect how the conductivity and temperature of the water column changes relative to depth. Conductivity is a measure of how well a solution conducts electricity and it is directly related to salinity. By measuring the conductivity of seawater, the salinity can be derived from the temperature and pressure of the same water. The depth is then derived from the pressure measurement by calculating the density of water from the temperature and the salinity. ([source]((https://oceanexplorer.noaa.gov/facts/ctd.html))
+A CTD device’s primary function is to detect how the conductivity and temperature of the water column changes relative to depth. Conductivity is a measure of how well a solution conducts electricity and it is directly related to salinity. By measuring the conductivity of seawater, the salinity can be derived from the temperature and pressure of the same water. The depth is then derived from the pressure measurement by calculating the density of water from the temperature and the salinity. ([source](https://oceanexplorer.noaa.gov/facts/ctd.html))
 
 - Conductivity, Temperature and Depth 
 - a proxy for the salinity of water
