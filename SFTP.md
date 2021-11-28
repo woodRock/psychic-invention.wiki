@@ -54,6 +54,7 @@ Then to close the SFTP connection the user must say good bye.
 sftp> bye
 ```
 
+
 ## Appendix
 
 ### FTP
