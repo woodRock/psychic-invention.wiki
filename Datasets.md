@@ -35,11 +35,3 @@ The chemical dataset can be found [here](https://github.com/woodRock/psychic-inv
 
 - [ ] TODO
 
-# WinSCP 
-
-- TODO Expand \w screenshots. 
-- Use Paegent for ssh-rsa key. 
-- My SSH key works for NZODN. 
-- Use WinSCP to connect to the server.
-- Visualization of directory structure.
-
