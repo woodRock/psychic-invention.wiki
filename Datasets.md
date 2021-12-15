@@ -10,7 +10,7 @@ Biodiversity is the variety and variability of life on Earth. Biodiversity is ty
 - display bounding box only on the map
 - bounding box crosses the 180 degree line
 
-[GeoNetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple) dataset
+[GeoNetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple)
 [NZODN Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=ee2c94b6-5d4b-4e36-a18b-c300c5139158)
 
 # CTD
