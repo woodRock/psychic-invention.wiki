@@ -1,4 +1,4 @@
-# Benthic
+# Benthic - Chattham Sound
 
 The benthic zone is the ecological region at the lowest level of a body of water such as an ocean, lake, or stream, including the sediment surface and some sub-surface layers. ([source](https://en.wikipedia.org/wiki/Benthic_zone))
 
@@ -10,7 +10,8 @@ Biodiversity is the variety and variability of life on Earth. Biodiversity is ty
 - display bounding box only on the map
 - bounding box crosses the 180 degree line
 
-[Published](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple) dataset
+[Published - GeoNetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple) dataset
+[Dataset - NZODN - Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=ee2c94b6-5d4b-4e36-a18b-c300c5139158)
 
 # CTD
 
@@ -33,7 +34,8 @@ The New Zealand offshore seabed hosts diverse resources including phosphate rich
 
 The chemical dataset can be found [here](https://github.com/woodRock/psychic-invention/blob/main/NZPhophoriteGeochemistry.csv). This contains NZ Phophorite Geochemistry readings. The data is an XSLX file that has been transposed into a CSV file. Each row contains a station, coordinates and its respective measurements.
 
-# Benthic (2) 
+[Dataset - Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=50&currTab=simple)
 
-- [ ] TODO
+# Benthic (2) - Chatham Sound and Campbell Plateau
 
+[Dataset - NZODN Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=28e841e3-19e9-4473-a1ed-f112bca5ac1a)
