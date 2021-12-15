@@ -10,8 +10,8 @@ Biodiversity is the variety and variability of life on Earth. Biodiversity is ty
 - display bounding box only on the map
 - bounding box crosses the 180 degree line
 
-[Published - GeoNetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple) dataset
-[Dataset - NZODN - Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=ee2c94b6-5d4b-4e36-a18b-c300c5139158)
+[GeoNetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=40&currTab=simple) dataset
+[NZODN Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=ee2c94b6-5d4b-4e36-a18b-c300c5139158)
 
 # CTD
 
@@ -26,7 +26,7 @@ A CTD device’s primary function is to detect how the conductivity and temperat
 
 - [ ] TODO 
 
-[Published](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=44&currTab=simple) dataset
+[Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=44&currTab=simple) dataset
 
 # Chemical Analysis 
 
@@ -34,8 +34,8 @@ The New Zealand offshore seabed hosts diverse resources including phosphate rich
 
 The chemical dataset can be found [here](https://github.com/woodRock/psychic-invention/blob/main/NZPhophoriteGeochemistry.csv). This contains NZ Phophorite Geochemistry readings. The data is an XSLX file that has been transposed into a CSV file. Each row contains a station, coordinates and its respective measurements.
 
-[Dataset - Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=50&currTab=simple)
+[Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=50&currTab=simple)
 
 # Benthic (2) - Chatham Sound and Campbell Plateau
 
-[Dataset - NZODN Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=28e841e3-19e9-4473-a1ed-f112bca5ac1a)
+[NZODN Portal](https://nzodn.nz/geonetwork/srv/eng/metadata.show?uuid=28e841e3-19e9-4473-a1ed-f112bca5ac1a)
