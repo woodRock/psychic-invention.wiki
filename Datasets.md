@@ -26,7 +26,7 @@ A CTD device’s primary function is to detect how the conductivity and temperat
 
 - [ ] TODO 
 
-[Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=44&currTab=simple) dataset
+[Geonetwork](https://nzodn.nz/geonetwork/srv/eng/metadata.show?id=44&currTab=simple)
 
 # Chemical Analysis 
 
