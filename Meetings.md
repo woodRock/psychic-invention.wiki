@@ -424,3 +424,20 @@ Attendees: Andrea, Jesse , Susi, Kevin
   - processing needed - done by scripting.
 - Thursday 12-3pm 4th November - show Andrea the NZODN process. 
 - Meeting at some point (same day^) between 12pm - 2pm.
+
+## 2021-11-15 - Christmas Wrap up
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Glen, Susi and Jesse
+
+- 2nd Biological Dataset - Benthic Biological Dataset for Campbell Rise and Chattam Sound - is done. 
+- Sned Suzi an email with URLs / explanation for: 
+  - oceanographic dataset. 
+  - chemical dataset. 
+- Chemical dataset, publish next year, can only publish when the research paper is ready. 
+- Documentation needed for the ingestion process [Tool](https://readthedocs.org/)
+- Possibility of casual work for Niwa involving geographical stuff. 
+- Nivos is used by DOC and Niwa. Nissos has changed to Nivos. 
+- Full-time data entry job available. 
+- WMS seems to be working internally, not externally (i.e. Apache2 https server)
