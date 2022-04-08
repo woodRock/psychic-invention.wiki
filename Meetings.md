@@ -464,3 +464,18 @@ Attendees: Andrea, Susi, Jesse
 - [x] Readthedocs, provides online documentation that autogenerates a pdf each time the source is updated. 
     - Docs are required to ensure easy maintenance (in case I leave and/or for future me). 
 - Contract may take a while to process, everyone is on leave or on a voyage.
+
+
+## 2022-02-02 - Andrea's Last Day
+
+**Time:** 13:00 - 14:00, 
+**Location:** Microsoft Teams
+Attendees: Andrea, Susi, Jesse
+
+- Andrea has resigned - taken a new job for his own personal development at snapper. 
+- Information for the datasets that Glenn ingested can go on the datasets page of the wiki page - https://psychic-invention.readthedocs.io/en/latest/datasets.html. 
+- Audience for documentation is a developer, it can be a very technical description of details related to the ingestion process. 
+- [ ] TODO continue work on the documentation - write a hello world example for the zip folder. 
+- Susi will send Lyttleton dataset header file with information regarding the 3rd dataset. 
+
+
