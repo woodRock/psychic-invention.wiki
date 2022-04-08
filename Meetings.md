@@ -466,7 +466,7 @@ Attendees: Andrea, Susi, Jesse
 - Contract may take a while to process, everyone is on leave or on a voyage.
 
 
-## 2022-02-02 - Andrea's Last Day
+## 2022-04-08 - Andrea's Last Day
 
 **Time:** 13:00 - 14:00, 
 **Location:** Microsoft Teams
