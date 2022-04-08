@@ -442,7 +442,7 @@ Attendees: Andrea, Glen, Susi and Jesse
 - Full-time data entry job available. 
 - WMS seems to be working internally, not externally (i.e. Apache2 https server)
 
-## 2022-02-02 - Christmas Wrap up
+## 2022-02-02 - New Year Meeting
 
 **Time:** 12:00 - 12:30, 
 **Location:** Niwa
