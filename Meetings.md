@@ -441,3 +441,26 @@ Attendees: Andrea, Glen, Susi and Jesse
 - Nivos is used by DOC and Niwa. Nissos has changed to Nivos. 
 - Full-time data entry job available. 
 - WMS seems to be working internally, not externally (i.e. Apache2 https server)
+
+## 2022-02-02 - Christmas Wrap up
+
+**Time:** 12:00 - 12:30, 
+**Location:** Niwa
+Attendees: Andrea, Susi, Jesse
+
+- Susi's office is in the Allen building. 
+- Sign in at reception, due to covid precautions. 
+- Fish, Andrea had fish thrown at him. 
+- IPENZ contract for 2x datasets + Documentation. 
+    1. Ocean acidification dataset  - Kim Curry 
+        - needs to be a consistent format. 
+        - highest priority - needs a data stream. 
+        - ensure consistency for coming years. 
+    2. Cath data (trawls) - possible? 
+    3. Lyttleton monitoring location dataset - approved by Kevin McKay. 
+- Data compliant with standard format for CTD dataset (i.e. CTD, oceanographic, benthic). 
+- In 2 years, we will struggle to understand the schemas we made today. It is important to make maintenance easy. 
+- [ ] TODO: explore existing acidification dataset on NZODN. 
+- [x] Readthedocs, provides online documentation that autogenerates a pdf each time the source is updated. 
+    - Docs are required to ensure easy maintenance (in case I leave and/or for future me). 
+- Contract may take a while to process, everyone is on leave or on a voyage.
