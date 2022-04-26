@@ -484,6 +484,7 @@ TODO:
 **Location:** Microsoft Teams
 Attendees: Susi, Jesse
 
+Notes:
 - Keep Niwa account for easy internal access. 
 - Can easily change the name of a metadata record on GeoNetowk without affecting anything else - this is the last step in the chain before NZODN. 
 - Susi will publish the Phosphoric dataset (shortly). 
