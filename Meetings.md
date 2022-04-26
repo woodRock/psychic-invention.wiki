@@ -478,4 +478,25 @@ Attendees: Andrea, Susi, Jesse
 - [ ] TODO continue work on the documentation - write a hello world example for the zip folder. 
 - Susi will send Lyttleton dataset header file with information regarding the 3rd dataset. 
 
+## 2022-04-22 - Andrea's Last Day
+
+**Time:** 13:00 - 14:00, 
+**Location:** Microsoft Teams
+Attendees: Susi, Jesse
+
+- Keep Niwa account for easy internal access. 
+- Can easily change the name of a metadata record on GeoNetowk without affecting anything else - this is the last step in the chain before NZODN. 
+- Susi will publish the Phosphoric dataset (shortly). 
+- Oceanographic (to be published) 
+- Benthic II (published) 
+- [ ] Ask Glenn how to add the time filter and date metadata to NZODN. 
+- [ ] See if the Benthic dataset has a timestamp associated with it in the PSQL database. 
+- [x] Need to log in to the Niwa internal GitHub space. 
+- Lyttleton dataset is 80+ XLS spreadsheets. 
+  - Each year has several spreadsheets. 
+  - Just needs to be published? (yes) 
+  - one-off? Susi will ask (yes)
+- [ ] Invoice Susi next week, before or on the 30th of April - as per contract. 
+- Next meeting is on Friday 6rh of May - 2 weeks away.
+
 
