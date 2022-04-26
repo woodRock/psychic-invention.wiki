@@ -4,8 +4,6 @@
 **Location:** Niwa
 Attendees: Andrea, Glen, Susi and Jesse
 
-### Notes
-
 Yesterday at my internship I had a meeting with Susi and Andrea. this was regarding the NZODN Data Ingestion. This involves ingesting a dataset to the GeoServer by Christmas. I will ingest one dataset as work experience. then once successful, I will be contracted to ingest each dataset afterwards.
 
 The difficulty in ingesting data arises from multi-disciplinary data sets. For example, Seismic, Ecological, Weather. They each come with their own preferences for file formats and conventions. The project exists since Niwa must make a certain quota of their data available to the public.
@@ -20,8 +18,6 @@ Glenn, who works at Catalyst, was previously in charge of ingesting GIS data fro
 **Location:** Niwa
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
 The NZODN ingestion project is off to a good start. Andrea and Susi joined me on teams to discuss the details of the job. The project consists of ingesting two datasets to a GeoServer application. Biology and CTD dataset. These have been discussed previously (at the workshop #1).
 
 We now have a port of contact for the technical and scientific aspects of each dataset. For the Biology dataset, we have Dave Bowden (Scientist) and Glenn Wallbran (Technician). For the CTD we have Brett Grant (Scientist), and again Glenn. Additionally, should I have peripheral questions I can contact Susi (Geo-Physicist). Her availability is limited due to a voyage on the Tangora.
@@ -35,18 +31,16 @@ Andrea has suggested that I come into Niwa twice a week in order to make progres
 **Location:** Niwa
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
 Andrea, Susi and I had a meeting do discuss the progress towards the NZODN project. In this meeting, we discussed the requirements for the project and addressed the questions raised in #4.
 
-#### Data Analysis
+Data Analysis:
 - _CR\_finalforweb.csv_: points for all the datasets.
 - _CR\_Classification_: normal geo tiffs.
 - _final_single_taxon_ensembles_: two folders with 20 rasters.
 - _CV_: confidence layer, the probability of the observation is accurate.
 - _HS_: habitat suitability, the likelihood a taxon lives where it was observed.
 
-#### Requirements
+Requirements:
 - Just need the data-set to be downloaded. A zip file o the whole data-set with a README.
 - Should show up on the NZODN search engine.
 - Includes the metadata for the research.
@@ -54,11 +48,11 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 - Dave Bowden, will provide the finalized zip file, so make sure process is reproducible.
 - Use `zip` for file compression, biologists have a preference for Windows operating system.
 
-#### Suggestions 
+Suggestions:
 - A blob field in postgres, can be used to store a link to a directory for download.
 - Use a script to replicate the database schema without data, use that as a testing platform.
 
-#### Issues raised
+Issues raised:
 - Emailed Glenn to ask for the NZODN password for the wellimos postgresql.
 - raised a ticked to get this password added to teampass
 - raised a ticket to fix the psql installation on the wellimos server.
@@ -71,19 +65,16 @@ Andrea, Susi and I had a meeting do discuss the progress towards the NZODN proje
 **Location:** Microsoft Teams
 Attendees: Andrea, Kevin, Susi and Jesse
 
-### Notes
-
+Notes:
 - The publish folder is owned by the robot user, suggests a dedicated service for uploading data. 
 - Add a folder to `data/niwa/publish` called bio, with r and x permissions 
 - job opportunity with Python - Ask Andrea. Web portal clone for the Pacific Islands. Copy of an Australian system (similar to NZODN)
 - Move the folder manually with help from the ID, just for this use case. Another solution will be required further down the track.
 
-### Kevin Mackay
-
+Kevin Mackay (afterward):
 We spoke to Kevin to clarify the specifications required for the GeoNetwork [catalogue](https://nzodn.nz/geonetwork/). All that is required is the URL for WMS and WFS. Kevin described the downloading as a blackbox, likely to be handled by the [GeoServer](https://nzodn.nz/geoserver/web/). We now have an account on the metadata catalogue, this can be used to create entries. These entries are not visible to the public until we change the permissions. 
 
-### Service Desk
-
+Service Desk:
 We spoke the service desk regarding our ticket #8. The lack of documentation for the NZODN service provided by a third-party vendor is not ideal. We are making direct changes to a production server. The only backup available is to restart the entire server (which can take a couple of days). However, for now, we will be granted sudo access to use the `robot` user on the `wellimos` server.
 
 ## 2020-11-12 - In-person Meeting
@@ -92,8 +83,7 @@ We spoke the service desk regarding our ticket #8. The lack of documentation for
 **Location:** Niwa
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
+Notes:
 - Learn how GeoServer is set up on the Wellmos server. It is an open-source application written in Java.
 - Write documentation for how the NZODN, GeoSever, GeoNetwork, has been set up.
 - Make a diagram to explain the NZODN workflow 
@@ -107,8 +97,7 @@ Attendees: Andrea, Susi and Jesse
 **Location:** Niwa
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
+Notes:
 - The rasters did no have projections set, so the zipfile needs to be updated
 - same folder as previous, needs to be moved to the publish directory when updated
 - raise a ticket for the security exploit on the GeoServer page
@@ -123,8 +112,7 @@ Attendees: Andrea, Susi and Jesse
 **Location:** Microsoft Teams
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
+Notes:
 - data updates constantly
 - CTD data is a good example
 - Uses a CRON job to migrate data to NZODN
@@ -152,15 +140,13 @@ Attendees: Andrea, Susi and Jesse
 Attendees: Andrea, Kevin, Susi and Jesse
 
 Questions to consider:
-
 - [x] Where can the data be stored if not on ftp server? 
 - [x] sftp seems to be the solution, who would need access (requires a private key and IT to set it up)
 - [x] This is the location where we would pull the data from.
 - [x] Folder should be name meaningful, such as “Oceanographic_CTD” 
 - [x] Dat2 is a simple text file in the same structure as DAT3, which the mooring CTD data are in.
 
-### Notes
-
+Notes:
 - NZODN crashed, will raise ticket to restart the Apache/GeoServer/GeoNetwork services on the server
 - As soon as this is fixed Susi will publish the dataset
 - NIWA is stopping using FTP, moving to SFTP for a security reasons
@@ -186,8 +172,7 @@ Questions to consider:
 - look into the `loadMooringData.sh` and `loadAllMooringData.sh` to see how the FTP and PSQL parts of these scripts works.
 - write the first invoice by the mid-March
 
-## Questions for next meeting!!!
-
+Questions:
 - [x] Do we need time window, depth window, or else as they are for the fishery mooring data? (discussion)
 - [x] Locations are in the header of the single CTD data. How are they getting on the map? (Kevin, Brent, Jesse)
 - [x] What in NZODN is “NIWA-Water column and CTD data around New Zealand”? (Kevin)
@@ -198,8 +183,7 @@ Questions to consider:
 **Location:** Microsoft Teams
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
+Notes:
 - The SFTP server was called `NZODN@sftp.niwa.co.nz`. This is within the NIWA firewall. So a VPN or internal connection is required. 
 - De-Militarized Zone (DMZ) for all `niwa.co.nz` domains.
 - @Susi has started writing the contract, she will get me to fill out the details when she is ready.
@@ -213,7 +197,7 @@ Attendees: Andrea, Susi and Jesse
 **Location:** Microsoft Teams
 Attendees: Andrea, Susi and Jesse
 
-### Notes
+Notes:
 
 - Andrea - Upload public key.
 - Log rotate is a command-line utility in Linux that can be used to rotate log files.
@@ -226,7 +210,7 @@ Attendees: Andrea, Susi and Jesse
 **Location:** Microsoft Teams
 Attendees: Susi and Jesse
 
-### Notes
+Notes:
 - Ask Brent --> IP (ownership) of side projects. Susi is 98% sure this not the case. 
 - Google, Oracle, Supreme Court case. 
 - Indemnity insurance - Susi will ask around (could ask Brent?)
@@ -238,11 +222,10 @@ Attendees: Susi and Jesse
   - Change FTP to SFTP in ingestion scripts. 
 - Running out of time.
 
-### TODO 
-
+TODO:
 - [ ] Get Polygon working.
 - [ ] Ask Glenn - "specific" questions. 
-- [ ] Cron jobs process working by end of June.
+- [x] Cron jobs process working by end of June.
 
 ## 2021-05-14 - Teams Meeting
 
@@ -250,8 +233,7 @@ Attendees: Susi and Jesse
 **Location:** Microsoft Teams
 Attendees: Andrea, Susi and Jesse
 
-### Notes
-
+Notes:
 - No meeting next week - Susi is too busy. 
 - Schedule meeting for Wednesday 26th, 10:15 am.
 - 2 weeks no meeting, then Wednesday after.
@@ -270,8 +252,7 @@ Attendees: Andrea, Susi and Jesse
 **Location:** Niwa
 Attendees: Andrea, Jesse 
 
-## Notes
-
+Notes:
 - `$# -eq 0` checks if there are no parameters passed to the script.
 - If none, then the usage for the script is displayed to the user. 
 - `&&` implies the RHS is evaluated only if the LHS is true. 
@@ -288,19 +269,17 @@ Attendees: Andrea, Jesse
 - Work in person at Niwa on Wednesday afternoon. 
 - Financial year ends at the end of March. 
 
-### Todo
-
+TODO:
 - [x] Fix the polygon for the biology dataset. 
-- [ ] Get the CTD data ingested using SFTP. 
-- [ ] Convert ingestion to SFTP for existing data streams.
+- [x] Get the CTD data ingested using SFTP. 
+- [x] Convert ingestion to SFTP for existing data streams.
 
 ## 2021-05-31 - Work \w Andrea
 **Time:** 12:00 - 12:30, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse 
 
-### Notes 
-
+Notes:
 - `getdata()` function is throwing an error.
 - `-a` is deprecated, in a single square bracket it functions as an and binary operator. In double brackets, it checks if a file exists.
 - `touch` creates a file, `chmod 700` makes a file executable to the user. 7 responds to read, write and execute.
@@ -315,8 +294,7 @@ Attendees: Andrea, Jesse
 - The script can't handle nested folders for an ftp `mget`.
 - It expects the same parent directory structure to be present where it copies the data to.
 
-### Todo 
-
+TODO:
 - [x] Email Susi to see what needs to be ingested? 
 - [x] Organise in person meeting next week.
 
@@ -325,6 +303,8 @@ Attendees: Andrea, Jesse
 **Time:** 10:15 - 11:00, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse , Susi
+
+Notes:
 
 - We have found that the fisheries data scripts. 
 - Should be quite simple to pass as sftp rather than ftp. 
@@ -345,6 +325,8 @@ Attendees: Andrea, Jesse , Susi
 **Location:** Remote
 Attendees: Jesse
 
+Notes:
+
 - backup mooring folder, test in production.
 - `fisheries` already has ingestion process. 
 
@@ -352,6 +334,8 @@ Attendees: Jesse
 **Time:** 10:15 - 11:00, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse 
+
+Notes:
 
 - Work with Andrea onwards. 
 - Need to remove everything from testing on the production database.
@@ -364,6 +348,8 @@ Attendees: Andrea, Jesse
 **Time:** 12:00 - 18:00, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse 
+
+Notes:
 
 - Fisheries datasteam working on SFTP. 
 - Moorings datasteam working on SFTP. 
@@ -378,6 +364,8 @@ Attendees: Andrea, Jesse
 **Time:** 10:15 - 11:00, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse , Susi
+
+Notes:
 
 - Copied schema from NZODN CTD - renamed a new schema called `oceanographic`
 - Copied the mooring scripts into a new folder called oceanographic. 
@@ -403,6 +391,8 @@ Attendees: Andrea, Jesse , Susi
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse , Susi
 
+Notes:
+
 - It had a problem with HTTP/HTTPS redirect through the reverse proxy. 
 - IPENZ contract for next data ingestion. 
 - Aim to publish oceanographic dataset by new week - on NZODN. 
@@ -414,6 +404,8 @@ Attendees: Andrea, Jesse , Susi
 **Time:** 10:15 - 11:00, 
 **Location:** Microsoft Teams
 Attendees: Andrea, Jesse , Susi, Kevin
+
+Notes:
 
 - Two datasets: (1) Biological, (2) Chemical analysis
 - Give Susi the map name, and she can add it to the metadata on Geonetwork. 
@@ -430,6 +422,8 @@ Attendees: Andrea, Jesse , Susi, Kevin
 **Time:** 12:00 - 12:30, 
 **Location:** Niwa
 Attendees: Andrea, Glen, Susi and Jesse
+
+Notes:
 
 - 2nd Biological Dataset - Benthic Biological Dataset for Campbell Rise and Chattam Sound - is done. 
 - Sned Suzi an email with URLs / explanation for: 
@@ -448,6 +442,8 @@ Attendees: Andrea, Glen, Susi and Jesse
 **Location:** Niwa
 Attendees: Andrea, Susi, Jesse
 
+Notes:
+
 - Susi's office is in the Allen building. 
 - Sign in at reception, due to covid precautions. 
 - Fish, Andrea had fish thrown at him. 
@@ -460,11 +456,12 @@ Attendees: Andrea, Susi, Jesse
     3. Lyttleton monitoring location dataset - approved by Kevin McKay. 
 - Data compliant with standard format for CTD dataset (i.e. CTD, oceanographic, benthic). 
 - In 2 years, we will struggle to understand the schemas we made today. It is important to make maintenance easy. 
-- [ ] TODO: explore existing acidification dataset on NZODN. 
-- [x] Readthedocs, provides online documentation that autogenerates a pdf each time the source is updated. 
-    - Docs are required to ensure easy maintenance (in case I leave and/or for future me). 
 - Contract may take a while to process, everyone is on leave or on a voyage.
 
+TODO: 
+- [x] Readthedocs, provides online documentation that autogenerates a pdf each time the source is updated. 
+    - Docs are required to ensure easy maintenance (in case I leave and/or for future me). 
+- [ ] TODO: explore existing acidification dataset on NZODN. 
 
 ## 2022-04-08 - Andrea's Last Day
 
@@ -472,11 +469,14 @@ Attendees: Andrea, Susi, Jesse
 **Location:** Microsoft Teams
 Attendees: Andrea, Susi, Jesse
 
+Notes:
 - Andrea has resigned - taken a new job for his own personal development at snapper. 
 - Information for the datasets that Glenn ingested can go on the datasets page of the wiki page - https://psychic-invention.readthedocs.io/en/latest/datasets.html. 
 - Audience for documentation is a developer, it can be a very technical description of details related to the ingestion process. 
-- [ ] TODO continue work on the documentation - write a hello world example for the zip folder. 
 - Susi will send Lyttleton dataset header file with information regarding the 3rd dataset. 
+
+TODO: 
+- [x] continue work on the documentation - write a hello world example for the zip folder. 
 
 ## 2022-04-22 - Andrea's Last Day
 
@@ -489,14 +489,15 @@ Attendees: Susi, Jesse
 - Susi will publish the Phosphoric dataset (shortly). 
 - Oceanographic (to be published) 
 - Benthic II (published) 
-- [ ] Ask Glenn how to add the time filter and date metadata to NZODN. 
-- [ ] See if the Benthic dataset has a timestamp associated with it in the PSQL database. 
-- [x] Need to log in to the Niwa internal GitHub space. 
 - Lyttleton dataset is 80+ XLS spreadsheets. 
   - Each year has several spreadsheets. 
   - Just needs to be published? (yes) 
   - one-off? Susi will ask (yes)
-- [ ] Invoice Susi next week, before or on the 30th of April - as per contract. 
+
 - Next meeting is on Friday 6rh of May - 2 weeks away.
 
-
+TODO: 
+- [x] Need to log in to the Niwa internal GitHub space. 
+- [ ] Ask Glenn how to add the time filter and date metadata to NZODN. 
+- [ ] See if the Benthic dataset has a timestamp associated with it in the PSQL database. 
+- [ ] Invoice Susi next week, before or on the 30th of April - as per contract. 
