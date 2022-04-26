@@ -478,7 +478,7 @@ Notes:
 TODO: 
 - [x] continue work on the documentation - write a hello world example for the zip folder. 
 
-## 2022-04-22 - Andrea's Last Day
+## 2022-04-22 - Easter Weekend
 
 **Time:** 13:00 - 14:00, 
 **Location:** Microsoft Teams
