@@ -499,6 +499,36 @@ Notes:
 
 TODO: 
 - [x] Need to log in to the Niwa internal GitHub space. 
+- [x] See if the Benthic dataset has a timestamp associated with it in the PSQL database. 
 - [ ] Ask Glenn how to add the time filter and date metadata to NZODN. 
-- [ ] See if the Benthic dataset has a timestamp associated with it in the PSQL database. 
 - [ ] Invoice Susi next week, before or on the 30th of April - as per contract. 
+
+## TODO - Missing meetings 
+
+## 2022-07-15 - Meeting 
+**Time:** 13:00 - 14:00, 
+**Location:** Microsoft Teams
+Attendees: Susi, Jesse
+
+Notes: 
+- IPENZ contract has been signed, won't be another one for a while, since the contract was for a longer time period. 
+- No word from Kevin on the progress from Byron, but once the server is updated, I just check if the ingestion systems are working. contact
+- Susi is on leave for a while, not easily reachable during this time, contact if urgent. 
+- Susi asked Kevin about the parameter settings. i.e. "biological", for the Phosphorite dataset. These can be searched for on the NZODN portal, but don't show up in the right category. 
+- I can work on documentation, and transfer the docs to the Niwa GitHub, to get some hours in.
+- Next meeting: Friday, 2nd of September. 
+
+## 2022-09-09 - Meeting 
+**Time:** Friday, 14:00 - 15:00, 
+**Location:** Microsoft Teams
+Attendees: Susi, Jesse
+
+Notes: 
+- Susi is back from leave. 
+- Kevin published 3 datasets while Susi was away. 
+- Pause all active development on the Wellimos server while Byron is updating it. 
+- Pause on writing new documentation, and avoid duplication of work, as may not be up-to-date after the changes. 
+- A Digital Object Identifier (DOI) is for the registration and use of persistent interoperable identifiers. 
+- When publishing data, academic journals like to use DOIs for citing links o external resources. 
+- NZODN does not currently provide this service, GeoNetwork has [functionality](https://geonetwork-opensource.org/manuals/3.10.x/en/user-guide/associating-resources/doi.html) for DOIs, Niwa can not give out DOIs without more work. 
+- Next meeting; Friday 23rd of September, 14:00 - 15:00. 
