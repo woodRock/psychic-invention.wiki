@@ -532,3 +532,14 @@ Notes:
 - When publishing data, academic journals like to use DOIs for citing links o external resources. 
 - NZODN does not currently provide this service, GeoNetwork has [functionality](https://geonetwork-opensource.org/manuals/3.10.x/en/user-guide/associating-resources/doi.html) for DOIs, Niwa can not give out DOIs without more work. 
 - Next meeting; Friday 23rd of September, 14:00 - 15:00. 
+
+## 2022-08-07 - Meeting 
+**Time:** 14:00 - 14:30, 
+**Location:** Microsoft Teams
+Attendees: Susi, Jesse
+
+Notes: 
+- I sent Susi a link to the documentation page on readthedocs https://psychic-invention.readthedocs.io/en/latest
+- Hope that updating the system doesn't break any of the existing datasets that have been uploaded - avoid duplication of work. 
+- Wait for Byron's progress update from Kevin, before continuing work.
+- Next meeting: cancel next meeting, then Susi is at sea for 3 weeks, so **2022-09-18** is the next meeting.
