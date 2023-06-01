@@ -533,7 +533,7 @@ Notes:
 - NZODN does not currently provide this service, GeoNetwork has [functionality](https://geonetwork-opensource.org/manuals/3.10.x/en/user-guide/associating-resources/doi.html) for DOIs, Niwa can not give out DOIs without more work. 
 - Next meeting; Friday 23rd of September, 14:00 - 15:00. 
 
-## 2022-08-07 - Meeting 
+## 2022-10-07 - Meeting 
 **Time:** 14:00 - 14:30, 
 **Location:** Microsoft Teams
 Attendees: Susi, Jesse
